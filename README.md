@@ -1,10 +1,10 @@
-# Network Failure Simulation - Assignment 04
+# Network Failure Simulation
 
 A production-ready Next.js application that simulates **Network Failure** scenarios in a realistic, full-featured way. This project demonstrates deterministic failure injection, structured logging, retry strategies with exponential backoff, and comprehensive observability tooling.
 
-## 🎯 Assignment Implementation
+## 🎯 Implementation
 
-This application implements **Network Failure** simulation as specified in Assignment 04. The implementation includes:
+This application implements **Network Failure** simulation as specified in Project. The implementation includes:
 
 ### Core Requirements Implemented
 
@@ -327,7 +327,7 @@ npm start
 
 The production build is optimized and ready for deployment to platforms like Vercel, Netlify, or any Node.js hosting service.
 
-## ✅ Assignment Checklist
+## ✅ Project Checklist
 
 - ✅ Happy path demonstration (initial load shows products successfully)
 - ✅ Deterministic failure injection via UI toggle
@@ -347,6 +347,6 @@ The production build is optimized and ready for deployment to platforms like Ver
 
 ## 📝 Notes
 
-This application was built to be **production-ready** and **immediately runnable**. All code is fully commented to explain which parts implement specific assignment requirements. The failure simulation is deterministic and reproducible, making it ideal for demonstration and testing scenarios.
+This application was built to be **production-ready** and **immediately runnable**. All code is fully commented to explain which parts implement specific Project requirements. The failure simulation is deterministic and reproducible, making it ideal for demonstration and testing scenarios.
 
-For questions or issues, check the inline code comments which reference assignment requirements throughout the codebase.
+For questions or issues, check the inline code comments which reference Project requirements throughout the codebase.
